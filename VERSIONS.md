@@ -6,8 +6,14 @@ Current versions of all skills. Agents can compare against local versions to che
 |-------|---------|--------------|
 | aiven-kafka-setup-avn | 1.0.0 | 2026-04-02 |
 | aiven-kafka-share-groups | 0.1.0 | 2026-07-13 |
+| aiven-runtime-deploy | 0.1.0 | 2026-09-24 |
 
 ## Recent Changes
+
+### 2026-09-24
+
+- Initial release of `aiven-runtime-deploy` 0.1.0: deploy an app from a GitHub
+  repository to Aiven Runtime with the `avn` CLI.
 
 ### 2026-07-14
 

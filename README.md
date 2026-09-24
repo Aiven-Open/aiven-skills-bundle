@@ -51,12 +51,15 @@ end-to-end, prompting you only when a decision is needed.
 |------------|----------------|-------------|
 | Aiven Kafka Setup (avn CLI) | `create an end-to-end working kafka example` | Create and configure an Apache Kafka cluster using the `avn` CLI tool, including SASL_SSL auth, Schema Registry, and a working producer-consumer example. |
 | Aiven Kafka Share Groups | `Please, create a share group example for <SERVICE_NAME_IN_AIVEN>` | Build and run a Java Share Group consumer demo (KIP-932) against an existing Aiven Kafka 4.2 service using `KafkaShareConsumer` over SSL/mTLS. |
+| Aiven Runtime Deploy | `deploy my app to Aiven Runtime` | Deploy an app from a GitHub repository to Aiven Runtime with the `avn` CLI, or create a minimal app and deploy it. |
 
 ## Prerequisites
 
 The **Aiven Kafka Setup (avn CLI)** skill requires [aiven-client (`avn`)](https://github.com/aiven/aiven-client). See the repository for installation instructions.
 
 The **Aiven Kafka Share Groups** skill requires an existing Aiven Kafka 4.2 service and Java 17+ with Maven. The service name is passed directly in the trigger phrase.
+
+The **Aiven Runtime** skills require an [aiven-client (`avn`)](https://github.com/aiven/aiven-client) release with the `avn service application` commands, and a GitHub repository with a Dockerfile or Containerfile.
 
 ---
 
